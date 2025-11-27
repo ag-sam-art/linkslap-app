@@ -1,0 +1,42 @@
+Create the complete frontend for my web app called LinkSlap. This app allows users to enter a prompt, and based on that prompt, an AI agent will be automatically generated (examples: AI receptionist, lead finder, researcher, assistant). The frontend should be built in pure HTML, CSS, and JavaScript (or React if needed), with the cleanest, most professional structure possible so that any backend developer can easily integrate APIs, databases, and authentication later. Do not include any references to Replit or AI in the code comments or UI.
+
+Design requirements: Use a world-class black themed UI with a modern, classy, and minimal aesthetic.  ANd pls only use black white combo to make it look classy , like black background is must , The design should feel futuristic but professional, with smooth animations, glowing highlights, and highly attractive layouts. Make sure buttons, forms, and dashboards are responsive and visually impressive. The UI should include:
+
+Landing Page → explains what LinkSlap is (AI agent builder).
+
+User Prompt Section → where users can type what kind of AI agent they want.
+
+Generated Agent Dashboard → after submitting, show a placeholder dashboard where the generated agent will appear (backend developer will connect this later).
+
+Login/Signup Pages → clean, modern, with form validation.
+
+Navigation Bar + Footer → sleek black theme with classy typography.
+
+Responsive Design → should look amazing on desktop, tablet, and mobile.
+
+Additional requirements:
+
+Use clear class/id naming conventions so backend developers can easily connect APIs later.
+
+and make it in purely react 
+
+Ensure smooth animations for transitions (e.g., page load, button hover, form input).
+
+Make the design so polished that a backend developer would not recognize it was generated automatically.* and do whole backend except the database for db just provide me a textarea in chat only not in app then i will add the api of firebase backend and make it the best of best design app which is the worlds eye catching, most beautiful app
+
+
+Anyone can pre-order at an exclusive early-bird price.
+
+If you’re one of the first 100 people to use the code SLAP during pre-order, you lock in the absolute best price: $1,197. This saves you 40% compared to what everyone else pays at launch.
+
+When those 100 discount codes are gone, you can still pre-order for $1,497—which is 25% less than the launch price, but you won’t get the deeper 40% off.
+
+Once Linkslap officially launches on September 6, the price goes up to $1,997. No discount codes, no early access. You pay full price if you wait.
+
+After launch, only 50 people will be able to register. Once those spots are filled, the offer closes. There will be a long wait before new slots open, and nobody knows exactly when that will be.
+
+If you act during the pre-order window, you guarantee your spot and save big—either with code SLAP for $1,197 (first 100 only), or $1,497 for everyone else who pre-orders without the code or after the code limit is hit.
+
+Miss pre-order? The price jumps to $1,997 and availability drops to just 50 spots—after that, registration closes for months.
+
+This is a genuine scarcity offer: biggest savings and guaranteed access go to quick movers, and once the early-bird spots and codes are gone, there’s no going back. but u have to give me full access that when i want i can open the slots or when i want i can close the slots and also i can determine how many no. of people can login or signup - and complete the whole backend and whole frontend without any even a single errror   and for signup login , just i can enter any data and i will go inside app , later my backend developer will connect it to real database 
