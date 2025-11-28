@@ -89,7 +89,7 @@ export default function SignupForm({
             <span className="text-2xl font-bold text-white">LinkSlap</span>
           </div>
           <h1 className="text-2xl font-bold text-white mb-2">Create your account</h1>
-          <p className="text-white/60">Start building AI agents in seconds</p>
+          <p className="text-white/60">Start building agents in seconds</p>
         </div>
 
         <Card className="bg-white/[0.03] border-white/10 p-6">

@@ -12,13 +12,13 @@ interface AgentPromptProps {
 const examples = [
   {
     icon: Bot,
-    title: "AI Receptionist",
-    prompt: "Create an AI receptionist for my dental clinic that can schedule appointments, answer FAQs about services, and handle patient inquiries 24/7"
+    title: "Receptionist",
+    prompt: "Create a receptionist for my dental clinic that can schedule appointments, answer FAQs about services, and handle patient inquiries 24/7"
   },
   {
     icon: Search,
     title: "Lead Finder",
-    prompt: "Build a lead finder agent that identifies potential B2B clients in the SaaS industry, qualifies them based on company size and funding, and extracts contact information"
+    prompt: "Build a lead finder that identifies potential B2B clients in the SaaS industry, qualifies them based on company size and funding, and extracts contact information"
   },
   {
     icon: FileText,
@@ -67,8 +67,8 @@ export default function AgentPrompt({ onSubmit, isLoading = false }: AgentPrompt
             What Agent Do You Need?
           </h2>
           <p className="text-lg text-white/60 max-w-2xl mx-auto">
-            Describe your ideal AI agent in plain English. Be as specific as you want - 
-            our AI will understand and build exactly what you need.
+            Describe your ideal agent in plain English. Be as specific as you want - 
+            our system will understand and build exactly what you need.
           </p>
         </motion.div>
 
@@ -83,7 +83,7 @@ export default function AgentPrompt({ onSubmit, isLoading = false }: AgentPrompt
             <Textarea
               value={prompt}
               onChange={(e) => setPrompt(e.target.value.slice(0, maxLength))}
-              placeholder="Example: Create an AI receptionist for my law firm that can schedule consultations, answer basic legal FAQs, qualify leads, and collect client information before their first meeting..."
+              placeholder="Example: Create a receptionist for my law firm that can schedule consultations, answer basic legal FAQs, qualify leads, and collect client information before their first meeting..."
               className="min-h-[200px] bg-transparent border-0 text-white placeholder:text-white/30 focus-visible:ring-0 resize-none text-base"
               data-testid="input-agent-prompt"
             />

@@ -37,7 +37,7 @@ interface AgentDashboardProps {
 export default function AgentDashboard({ agent, isLoading = false }: AgentDashboardProps) {
   const [chatInput, setChatInput] = useState("");
   const [chatMessages, setChatMessages] = useState<{ role: "user" | "agent"; content: string }[]>([
-    { role: "agent", content: "Hello! I'm your AI agent. How can I help you today?" }
+    { role: "agent", content: "Hello! I'm your agent. How can I help you today?" }
   ]);
 
   const handleSendMessage = () => {
@@ -58,10 +58,10 @@ export default function AgentDashboard({ agent, isLoading = false }: AgentDashbo
   // todo: remove mock functionality
   const mockAgent: Agent = agent || {
     id: "agent-001",
-    name: "Legal Receptionist AI",
-    type: "AI Receptionist",
+    name: "Legal Receptionist",
+    type: "Receptionist",
     status: "active",
-    description: "An AI receptionist for law firms that handles appointment scheduling, client intake, and basic legal inquiries.",
+    description: "A receptionist for law firms that handles appointment scheduling, client intake, and basic legal inquiries.",
     capabilities: [
       "Schedule consultations",
       "Answer legal FAQs",
@@ -90,7 +90,7 @@ export default function AgentDashboard({ agent, isLoading = false }: AgentDashbo
               <div className="w-16 h-16 border-4 border-white/10 border-t-white rounded-full animate-spin" />
               <Zap className="absolute inset-0 m-auto h-6 w-6 text-white" />
             </div>
-            <p className="text-white/60 mt-6 text-lg">Generating your AI agent...</p>
+            <p className="text-white/60 mt-6 text-lg">Generating your agent...</p>
             <p className="text-white/40 mt-2 text-sm">This usually takes 10-15 seconds</p>
           </div>
         </div>
